@@ -84,6 +84,10 @@ To get a new ID to delete call the GET agenda method one more time, so the new I
 If you delete all the entries of instance just Create a new one with Post methods
 
 Good Luck! 
+Artem Duz.
++79168235636 - Whatsapp
+@artemduz - Telegram
+Feel free to ask questions)
 
 
 
